@@ -5,13 +5,15 @@
 We answer Cody and Detore's Question 6.7 (arXiv:2601.04351v2, §6, p. 21) negatively by counting repeated colors on the arms of a tree. We determine exactly when all finite trees are k,d-perfect. For even k ≥ 4 this holds precisely when d < 3k−4. For odd k ≥ 3 it holds precisely when d−1 ≤ (k−2)⌈(d+1)/(k−1)⌉. The proof gives the sharp chromatic bound for finite trees of arbitrary order.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25423520](https://doi.org/10.5281/zenodo.25423520)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25423519](https://doi.org/10.5281/zenodo.25423519)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [cody-detore-2026-question-6-7-refutation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cody-detore-2026-question-6-7-refutation?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp answer to Cody and Detore's tree perfection question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cody-detore-2026-question-6-7-refutation?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp answer to Cody and Detore's tree perfection question. Mathesis, version 2. https://doi.org/10.5281/zenodo.25423520
 
 ## Statement progress
 
