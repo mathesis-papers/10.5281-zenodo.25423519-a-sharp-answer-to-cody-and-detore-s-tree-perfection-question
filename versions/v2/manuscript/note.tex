@@ -1,0 +1,277 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp answer to Cody and Detore's tree perfection question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Bounded geodesics in trees; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp answer to Cody and Detore's\\tree perfection question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Cody and Detore's Question~6.7 (arXiv:2601.04351v2, \S6, p.~21)
+negatively by counting repeated colors on the arms of a tree.
+We determine exactly when all finite trees are $k,d$-perfect.
+For even $k\ge4$ this holds precisely when $d<3k-4$.
+For odd $k\ge3$ it holds precisely when
+$d-1\le(k-2)\lceil(d+1)/(k-1)\rceil$.
+The proof gives the sharp chromatic bound for finite trees of arbitrary order.
+\end{abstract}
+
+\section{The tree question}
+Cody and Detore ask, ``Are all finite trees $k,d$-perfect for all positive
+integers $k,d$?'' \cite[Question~6.7, p.~21]{cd}. The answer is no.
+They proved perfection for paths throughout the admissible range and for
+trees when $k=2$ or $(k,d)=(3,2)$
+\cite[Corollaries~4.5 and 3.5 and Proposition~3.6, pp.~12, 10]{cd}.
+See also \cite[\S5.3, p.~52]{survey}.
+Branching creates an obstruction at $k=4$. A single path sees at most two
+arms of a subdivided star, but a coloring must work for every pair at once.
+
+We use Definitions~1.1 and~3.1 of \cite[pp.~2, 8]{cd}.
+Let $d\ge1$ and $2\le k\le d+1$ be integers. In a finite graph $H$, consider
+all shortest paths of at most $d$ edges. A \emph{$k,d$-clique} is a set
+whose every $k$-element subset lies on one such path. Write $\omega^k_d(H)$
+for its maximum size. A \emph{$k,d$-proper coloring} uses each color at most
+$k-1$ times on each such path. Write $\chi^k_d(H)$ for the least positive
+number of colors needed. A color can occur at most $k-1$ times in a clique,
+since any $k$ occurrences would lie on a common path. Thus
+\[
+ \chi^k_d(H)\ \ge\ \left\lceil\frac{\omega^k_d(H)}{k-1}\right\rceil .
+\]
+A graph is \emph{$k,d$-perfect} if equality holds for every nonempty induced subgraph
+$H$, with paths measured in $H$ itself.
+
+\section{Four arms}
+For integers $m\ge2$, $r\ge1$, form $S_{m,r}$ by identifying one endpoint of each of $m$ disjoint paths
+of $r$ edges to a single hub. Call the $r$ vertices of each path away from
+the hub an \emph{arm}. This connected graph is a tree, since each arm is
+a path with just one edge to the hub.
+
+\begin{proposition}\label{ex}
+For $T=S_{4,4}$ we have $\omega^4_8(T)=9$ and $\chi^4_8(T)=4$.
+Consequently $T$ fails $4,8$-perfection on its own vertex set.
+\end{proposition}
+
+\begin{proof}
+Two arms and the hub form a nine-vertex shortest path, hence a clique.
+Any ten vertices meet at least three arms. Choose one vertex from each
+of three such arms and any fourth distinct vertex among the ten. No path
+contains these four vertices, since it would need three edges at the hub.
+
+With at most three colors, some color repeats on each arm. Select one
+repeated color per arm. Two arms select the same color, so their leaf-to-leaf
+path contains that color at least four times. Conversely, color each vertex
+by its distance from the hub modulo four. Each arm contains each color
+once, and the hub adds at most one occurrence on any path. Hence four
+colors suffice, exceeding the clique bound $\lceil 9/3\rceil=3$.
+\end{proof}
+
+\section{The sharp bound for trees}
+
+Fix $k\ge3$. For integers $s\ge0$ put
+\[
+ B(s)=\left\lceil\frac{s+1}{k-1}\right\rceil,\qquad
+ Q(s)=\max\left\{B(s),\left\lceil\frac{s-1}{k-2}\right\rceil\right\}.
+\]
+For a tree $T$ of diameter $D$, take $s=\min\{D,d\}$. The rounded
+clique bound is exactly $B(s)$. Indeed, a path of length $s$ supplies
+a clique. In any clique of size at least $k$, every triple lies on a
+path of length at most $s$, by extending it to a $k$-set.
+Choose two clique vertices at maximum distance. Every other clique
+vertex lies between them, since otherwise one of the other two distances
+in this triple would be larger. Thus the clique lies on a single path
+of length at most $s$. Smaller cliques give a rounded bound of at most one.
+
+\begin{theorem}\label{max}
+Every finite tree satisfies $\chi^k_d(T)\le Q(s)$. The maximum over
+all finite trees is $Q(d)$. It is attained by the rooted tree with
+$Q(d)$ children per internal vertex and all leaves at depth $d-1$.
+\end{theorem}
+\begin{proof}
+Following the parity coloring in \cite[Proposition~3.6, p.~10]{cd},
+root $T$ anywhere and color by depth modulo $q=Q(s)$. Suppose a path
+of length at most $s$ contains $k$ vertices of one color. Split it at
+the vertex of least depth. On either descending part, consecutive
+occurrences of the color are at least $q$ edges apart. If the split
+vertex has that color, the other $k-1$ occurrences require at least
+$(k-1)q\ge s+1$ edges in total. The same bound holds if all occurrences
+lie on one part. Otherwise each part needs at least one edge to reach
+its first occurrence, so the length is at least
+$2+(k-2)q\ge s+1$. This proves the upper bound.
+
+The stated rooted tree contains a path of length $d$, since $Q(d)\ge2$
+and $2(d-1)\ge d$. Suppose it admits a proper coloring with
+$B(d)\le c<Q(d)$ colors. Starting at the root $v_0$, choose a child
+$v_i$ of $v_{i-1}$ with a sibling $w_i$ of the same color, for
+$1\le i\le d-1$. This is possible because there are more children
+than colors. If a color occurs at least $k-1$ times among
+$v_1,\ldots,v_{d-1}$, let $v_i$ be its first occurrence. The path
+\[
+ w_i,\ v_{i-1},\ v_i,\ \ldots,\ v_{d-1}
+\]
+has $d+1-i\le d$ edges and at least $k$ vertices of that color.
+Hence $d-1\le c(k-2)$, contradicting $c<Q(d)$.
+\end{proof}
+
+\begin{corollary}\label{degree}
+Put $q=Q(d)$ and $N=1+q+\cdots+q^{d-1}$. For every $n\ge N$
+the maximum of $\chi^k_d$ over $n$-vertex trees of maximum degree
+at most $q+1$ is $q$. This gives a lower bound of $q$ for the
+corresponding graph extremum in \cite[Question~6.3, p.~20]{cd}.
+\end{corollary}
+\begin{proof}
+Extend a leaf of the extremal tree by a path of $n-N$ edges.
+All old paths remain shortest and the degree bound is preserved.
+\end{proof}
+
+\section{Which parameters work for every tree?}
+
+\begin{theorem}\label{class}
+All finite trees are $k,d$-perfect precisely in the following cases.
+\[
+\begin{array}{ll}
+ k=2, & \text{all }d,\\
+ k\ge3\ \text{odd}, & d-1\le(k-2)B(d),\\
+ k\ge4\ \text{even}, & d<3k-4.
+\end{array}
+\]
+\end{theorem}
+\begin{proof}
+The first case is \cite[Corollary~3.5, p.~10]{cd}. For $k\ge3$ it
+suffices to test equality on all trees. Indeed, induced subgraphs
+are forests. Components can reuse the same palette, and a clique
+of size at least $k$ lies in one component since any pair of its
+vertices extends to a $k$-subset. Thus both the chromatic number
+and the rounded bound are the maxima of the component values.
+
+For odd $k=2a+1$, Theorem~\ref{max} gives the criterion $Q(d)=B(d)$
+on trees of diameter at least $d$. For $D<d$, put $b=B(D)$,
+so $D+1\le2ab$. Root the tree at the middle vertex of a diameter
+path if $D=2r$. If $D=2r+1$, temporarily delete its middle edge and
+root each half at the incident endpoint. Each rooted tree has height
+at most $r$. Indeed, a vertex attaching to the diameter path at
+distance $j$ from one end has distance at most $\min(j,D-j)$ from
+its attachment point, by maximality of $D$. Adding the distance from
+there to the nearer center gives at most $r$.
+
+In both cases $r+1\le ab$. Color depth $i$ by $1+\lfloor i/a\rfloor$.
+This uses at most $b$ colors and each descending path uses a given
+color at most $a$ times. A path inside one rooted tree splits into
+at most two such parts. A path crossing the middle edge uses one part
+in each half. Thus each color occurs at most $2a$ times per path.
+
+For even $k\ge4$ suppose $d\le3k-5$. If $s\le k-2$, one color
+suffices. For $k-1\le s\le2k-3$ we have $B(s)=2$ and
+$s-1\le2(k-2)$. For $2k-2\le s\le3k-5$ we have $B(s)=3$
+and $s-1\le3(k-2)$. Thus $Q(s)=B(s)$ throughout and
+Theorem~\ref{max} applies.
+
+Conversely write $k=2a+2$ and take $S_{4,3a+1}$. Its diameter
+is $6a+2=3k-4$. For every $d$ at least this large the clique bound
+is three, since $6a+3=3(k-1)$. With three colors each arm contains
+some color at least $a+1$ times. Two arms select the same color,
+giving $2a+2=k$ occurrences on a path. This excludes perfection.
+\end{proof}
+
+\begin{corollary}
+The integers $d\ge2$ for which all finite trees are $3,d$-perfect
+are exactly $2,3,4$.
+\end{corollary}
+\begin{proof}
+The inequality $d-1\le\lceil(d+1)/2\rceil$ holds at $2,3,4$ and
+fails for $d\ge5$, since $(d+2)/2<d-1$ then.
+\end{proof}
+
+
+\section{The gap on equal arms}
+
+\begin{theorem}\label{arms}
+For integers $a\ge1$, $k=2a+2$, $m\ge2$, $r\ge a+1$ and $d\ge2r$,
+\[
+ \omega^k_d(S_{m,r})=2r+1,\qquad
+ \chi^k_d(S_{m,r})=\left\lceil\frac{mr+1}{ma+1}\right\rceil .
+\]
+\end{theorem}
+\begin{proof}
+The diameter path has at least $k$ vertices, so the clique calculation
+in Section~3 applies. For a given color write $x_i$ for its count on
+arm $i$. If the hub has this color, then $x_i+x_j\le2a$ for $i\ne j$.
+Summing over pairs counts each arm $m-1$ times, giving $\sum x_i\le ma$.
+Otherwise $x_i+x_j\le2a+1$. If the largest count is $a+t$ with
+$t\ge1$, every other count is at most $a+1-t$, giving
+\[
+ \sum x_i\le ma+1-(m-2)(t-1)\le ma+1 .
+\]
+If all counts are at most $a$ the bound is immediate. Each color
+therefore covers at most $ma+1$ vertices including the hub.
+
+Let $c$ be the displayed ceiling. Give the hub color one. Fill the first
+$\min(r,ac)$ positions on each arm with at most $a$ copies of each color.
+If $r>ac$, the $m(r-ac)\le c-1$ remaining positions can receive
+pairwise distinct colors other than one. On two arms and the hub
+each color occurs at most $2a+1$ times. Every path lies in such a union.
+\end{proof}
+
+\begin{corollary}
+For each fixed even $k=2a+2\ge4$ and $m\ge3$, the additive gap
+is unbounded as $r$ grows with $d=2r$.
+\end{corollary}
+\begin{proof}
+Before rounding, the chromatic number and clique bound in the formulas
+have slopes $m/(ma+1)$ and $2/(2a+1)$ in $r$, with positive difference
+$(m-2)/((ma+1)(2a+1))$. Rounding changes each value by less than one.
+For $a=1$, $m=4$, $r=15t+4$ we get $12t+4$ colors against $10t+3$
+for every integer $t\ge0$.
+\end{proof}
+
+\paragraph{Visibility covers.}
+For $k\ge3$ and $d\ge D$, $\chi^k_d(T)$ equals the $(k-3)$-mutual
+visibility covering number $\tau_{k-3}(T)$ of \cite[Definitions~1 and~29,
+pp.~2--3, 15]{vis}. Indeed, two vertices of a part must have at most
+$k-3$ internal vertices of that part on their unique shortest path.
+A violation gives $k$ occurrences, and conversely one can take the
+first and last of $k$ occurrences. Thus Theorem~\ref{arms} also
+evaluates $\tau_{2a-1}$ on these trees.
+
+\paragraph{Formal verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean}{Lean proof of Proposition~\ref{ex}}
+establishes that the 17-vertex graph is a tree (\texttt{tree}).
+The lemmas \texttt{clique\_size} and \texttt{chromatic\_size} give the
+exact values nine and four, respectively. The declaration
+\texttt{result} negates the universal equality for nonempty induced
+subgraphs by taking the identity embedding. The general results have written proofs. A separate finite check
+enumerates the four-vertex constraints of the example and tests the depth
+coloring of Theorem~\ref{max} for $3\le k\le30$, $k-1\le d\le100$.
+
+\begin{thebibliography}{9}
+\bibitem{cd} Brent Cody and Rose Detore,
+\emph{Metric general position extensions of classical graph invariants and perfection},
+\href{https://arxiv.org/pdf/2601.04351v2}{arXiv:2601.04351v2} [math.CO], 27 August 2026.
+\bibitem{survey} Ullas Chandran S.V., Sandi Klav\v zar and James Tuite,
+\emph{The General Position Problem: A Survey},
+\href{https://arxiv.org/pdf/2501.19385v5}{arXiv:2501.19385v5}, 16 August 2026.
+\bibitem{vis} Tonny K B and Shikhi M, \emph{$k$-Mutual Visibility in Graphs},
+\href{https://arxiv.org/pdf/2602.14500v3}{arXiv:2602.14500v3}, 30 June 2026.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

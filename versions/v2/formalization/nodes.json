@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s1",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "For $T=S_{4,4}$ we have $\\omega^4_8(T)=9$ and $\\chi^4_8(T)=4$.\nConsequently $T$ fails $4,8$-perfection on its own vertex set.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "Every finite tree satisfies $\\chi^k_d(T)\\le Q(s)$. The maximum over\nall finite trees is $Q(d)$. It is attained by the rooted tree with\n$Q(d)$ children per internal vertex and all leaves at depth $d-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "Put $q=Q(d)$ and $N=1+q+\\cdots+q^{d-1}$. For every $n\\ge N$\nthe maximum of $\\chi^k_d$ over $n$-vertex trees of maximum degree\nat most $q+1$ is $q$. This gives a lower bound of $q$ for the\ncorresponding graph extremum in \\cite[Question~6.3, p.~20]{cd}.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "All finite trees are $k,d$-perfect precisely in the following cases.\n\\[\n\\begin{array}{ll}\n k=2, & \\text{all }d,\\\\\n k\\ge3\\ \\text{odd}, & d-1\\le(k-2)B(d),\\\\\n k\\ge4\\ \\text{even}, & d<3k-4.\n\\end{array}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "The integers $d\\ge2$ for which all finite trees are $3,d$-perfect\nare exactly $2,3,4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "For integers $a\\ge1$, $k=2a+2$, $m\\ge2$, $r\\ge a+1$ and $d\\ge2r$,\n\\[\n \\omega^k_d(S_{m,r})=2r+1,\\qquad\n \\chi^k_d(S_{m,r})=\\left\\lceil\\frac{mr+1}{ma+1}\\right\\rceil .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-6-7-refutation:2:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c232f2e3a94b23e18999eddc71f95d0c6ab3d683",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c232f2e3a94b23e18999eddc71f95d0c6ab3d683/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion67Refutation.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-6-7-refutation:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-6-7-refutation",
+      "scope": "in_scope",
+      "statement": "For each fixed even $k=2a+2\\ge4$ and $m\\ge3$, the additive gap\nis unbounded as $r$ grows with $d=2r$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp answer to Cody and Detore's tree perfection question",
+      "toolchain": null,
+      "version": 2,
+      "work": "cody-detore-2026-question-6-7-refutation"
+    }
+  ]
+}
